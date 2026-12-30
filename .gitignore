@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.log
+# Real statements must never be committed
+*.csv
+!sample_data/*.csv

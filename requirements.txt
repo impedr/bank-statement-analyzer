@@ -1,0 +1,3 @@
+# Optional: only needed for the Telegram bot front-end.
+# The core analyzer and CLI use the Python standard library only.
+python-telegram-bot>=21,<23
